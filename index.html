@@ -126,6 +126,10 @@ header .sub{margin:.35rem 0 1rem;color:var(--muted);letter-spacing:.14em;text-tr
 footer{width:100%;background:rgba(0,0,0,.5);border-top:1px solid rgba(248,178,41,.25);padding:1.8rem 1rem;text-align:center;font-size:.9rem;color:var(--muted);z-index:1}
 footer img{height:52px;background:#fff;padding:5px;border-radius:8px;vertical-align:middle}
 footer p{margin:.8rem 0 0;font-size:.78rem;color:#999}
+.footer-links{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:1rem 0 .5rem}
+.btn-footer{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;background:#fff;color:#16233d;font-weight:700;text-decoration:none;border:1px solid transparent;transition:.25s}
+.btn-footer:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(255,255,255,.25)}
+.btn-footer.linkedin{background:#0077b5;color:#fff}
 @media(max-width:760px){.bilingual{grid-template-columns:1fr;gap:18px}.day-box{width:104px;height:104px}.day-number{font-size:2.1rem}.grid{gap:15px}.garland i{margin:0 5px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -185,8 +189,12 @@ footer p{margin:.8rem 0 0;font-size:.78rem;color:#999}
 </main>
 
 <footer>
-  <a href="https://github.com/Visitune/AVENTCALIFS" target="_blank" rel="noopener"><img id="footerLogo" src="asset/noel/noel-01.png" alt="VisiPilot — Calendrier de l'Avent 2026" style="height:auto;width:min(420px,90%);background:transparent;padding:0;border:0;border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.5)"></a>
-  <p>© 2026-2027 Visipilot — Expertise en sécurité alimentaire · <a href="legacy/index.html">Édition 2026 (legacy)</a> · <a href="https://github.com/Visitune/AVENTCALIFS" target="_blank" rel="noopener">Projet GitHub</a></p>
+  <a href="https://visipilot.com" target="_blank" rel="noopener"><img id="footerLogo" src="asset/noel/noel-01.png" alt="VisiPilot — Calendrier de l'Avent 2026" style="height:auto;width:min(420px,90%);background:transparent;padding:0;border:0;border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.5)"></a>
+  <div class="footer-links">
+    <a class="btn-footer" href="https://visipilot.com" target="_blank" rel="noopener">🌐 Visitez Visipilot.com</a>
+    <a class="btn-footer linkedin" href="https://www.linkedin.com/company/visipilot-conseil/home" target="_blank" rel="noopener">LinkedIn — Suivez-nous</a>
+  </div>
+  <p>© 2026-2027 Visipilot — Expertise en sécurité alimentaire</p>
 </footer>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
