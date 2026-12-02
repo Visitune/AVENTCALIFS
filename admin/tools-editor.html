@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Éditeur des outils — AVENTCALIFS</title>
+<style>
+:root{--gold:#f8b229;--red:#d42426;--dark:#0b0c10}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--dark);color:#e8e8ec;font-family:'Roboto',system-ui,sans-serif;padding:2rem 1rem}
+main{max-width:980px;margin:0 auto}
+h1{color:var(--gold);font-size:1.7rem;margin:0 0 .3rem}
+p.lead{color:#aeb4c0;margin:0 0 1.5rem;line-height:1.6}
+label{display:block;font-weight:700;margin-bottom:.5rem}
+textarea{width:100%;height:52vh;min-height:320px;background:#111725;color:#e6edf7;border:1px solid #33405a;border-radius:12px;padding:14px;font:13px/1.5 Consolas,Monaco,monospace;resize:vertical}
+textarea:focus{outline:2px solid var(--gold)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:1rem 0}
+button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:10px 20px;cursor:pointer;background:var(--gold);color:#201400}
+button.sec{background:#222c42;color:#e8e8ec}
+button:hover{filter:brightness(1.1)}
+#status{padding:.8rem 1rem;border-radius:10px;background:#111725;border-left:4px solid var(--gold);margin-top:1rem;white-space:pre-wrap;font-size:.9rem}
+code{background:#111725;padding:2px 6px;border-radius:5px;color:var(--gold)}
+a{color:var(--gold)}
+</style>
+</head>
+<body>
+<main>
+<h1>Éditeur des 24 outils</h1>
+<p class="lead">Modifiez le JSON ci-dessous, validez, puis téléchargez <code>tools.json</code> (source de vérité) <strong>et</strong> <code>tools.js</code> (version utilisée en <code>file://</code>). Remplacez les deux fichiers à la racine du projet.</p>
+
+<label for="json">Contenu de tools.json</label>
+<textarea id="json" spellcheck="false" aria-label="JSON des outils"></textarea>
+
+<div class="row">
+  <button id="validate">Valider</button>
+  <button class="sec" id="dlJson">Télécharger tools.json</button>
+  <button class="sec" id="dlJs">Télécharger tools.js</button>
+  <button class="sec" id="copy">Copier le JSON</button>
+  <button class="sec" id="reset">Recharger</button>
+</div>
+<div id="status" role="status" aria-live="polite">Chargement…</div>
+
+<p class="lead" style="margin-top:2rem">
+  Pour reconstruire les données depuis <code>Parc applications.html</code> (et régénérer aussi le catalogue) :
+  <code>python admin/generate-data.py "C:\Users\mmahj\OneDrive\Bureau\Parc applications.html"</code>.
+</p>
+</main>
+
+<script src="../tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var area = document.getElementById('json'), status = document.getElementById('status');
+  var data = [];
+
+  function show(msg, ok) {
+    status.textContent = msg;
+    status.style.borderLeftColor = ok ? '#36d07a' : '#d42426';
+  }
+  function load() {
+    if (window.TOOLS && window.TOOLS.length) {
+      data = window.TOOLS;
+      area.value = JSON.stringify(data, null, 2);
+      show(data.length + ' outils chargés depuis tools.js.', true);
+      return;
+    }
+    fetch('../tools.json').then(function (r) { return r.json(); })
+      .then(function (d) { data = d; area.value = JSON.stringify(d, null, 2); show(d.length + ' outils chargés.', true); })
+      .catch(function () { show('Impossible de charger les données.', false); });
+  }
+  function parse() {
+    try {
+      var d = JSON.parse(area.value);
+      if (!Array.isArray(d)) throw new Error('Le JSON doit être un tableau.');
+      if (d.length !== 24) throw new Error('Il doit y avoir exactement 24 outils (jour 25 = voeux).');
+      var days = d.map(function (x) { return x.day; }).sort(function (a, b) { return a - b; });
+      for (var i = 1; i <= 24; i++) if (days[i - 1] !== i) throw new Error('Jours manquants ou dupliqués : attendu 1 à 24.');
+      d.forEach(function (x) {
+        if (!x.title || !x.demo || !/^https?:\/\//.test(x.demo)) throw new Error('Outil jour ' + x.day + ' : titre ou URL invalide.');
+      });
+      data = d;
+      return true;
+    } catch (e) { show('JSON invalide : ' + e.message, false); return false; }
+  }
+  function download(name, text, type) {
+    var blob = new Blob([text], { type: type || 'application/json;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+  }
+
+  document.getElementById('validate').addEventListener('click', function () {
+    if (parse()) show('Validation OK : 24 outils, jours 1–24, URLs correctes. Pensez à télécharger les 2 fichiers.', true);
+  });
+  document.getElementById('dlJson').addEventListener('click', function () {
+    if (parse()) { download('tools.json', JSON.stringify(data, null, 2) + '\n'); show('tools.json téléchargé.', true); }
+  });
+  document.getElementById('dlJs').addEventListener('click', function () {
+    if (parse()) { download('tools.js', 'window.TOOLS = ' + JSON.stringify(data) + ';\n', 'application/javascript;charset=utf-8'); show('tools.js téléchargé.', true); }
+  });
+  document.getElementById('copy').addEventListener('click', function () {
+    if (!parse()) return;
+    navigator.clipboard.writeText(area.value).then(function () { show('JSON copié.', true); }, function () { show('Copie impossible ( navigateur ).', false); });
+  });
+  document.getElementById('reset').addEventListener('click', load);
+  load();
+})();
+</script>
+</body>
+</html>

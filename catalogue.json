@@ -1,0 +1,641 @@
+[
+  {
+    "name": "fsscv7",
+    "title": "FSSC 22000 V7 Checklist",
+    "repo": "M00N69/fsscv7",
+    "demo": "https://fsscv7.netlify.app",
+    "host": "Netlify",
+    "category": "Audit & certification",
+    "summary": "FSSC 22000 V7 Interactive Evaluation Checklist - PWA"
+  },
+  {
+    "name": "guideifsv8-visipilot",
+    "title": "Guide Interactif IFS Food v8",
+    "repo": "M00N69/guideifsv8-visipilot",
+    "demo": "https://guideifsv8-visipilot.netlify.app",
+    "host": "Netlify",
+    "category": "Audit & certification",
+    "summary": "Guide interactif pour l"
+  },
+  {
+    "name": "oiv-navigator",
+    "title": "OIV Navigator — Base documentaire œnologique et réglementaire",
+    "repo": "M00N69/oiv-navigator",
+    "demo": "https://oiv-navigator.netlify.app",
+    "host": "Netlify",
+    "category": "Données & outils",
+    "summary": "Explorateur du corpus documentaire de l"
+  },
+  {
+    "name": "Visi-orob",
+    "title": "Eau potable : procès-verbaux d'analyse par commune",
+    "repo": "M00N69/Visi-orob",
+    "demo": "https://m00n69.github.io/Visi-orob/",
+    "host": "GitHub Pages",
+    "category": "Données & outils",
+    "summary": "Consultez les procès-verbaux du contrôle sanitaire de l"
+  },
+  {
+    "name": "agrinfo",
+    "title": "AGRINFO — Latest EU AGRI-Food Policy Updates",
+    "repo": "Visitune/agrinfo",
+    "demo": "https://visitune.github.io/agrinfo/",
+    "host": "GitHub Pages",
+    "category": "Veille réglementaire",
+    "summary": "AGRINFO — Latest EU AGRI-Food Policy Updates"
+  },
+  {
+    "name": "AUDITOLIB",
+    "title": "Auditolib - Planification d'Audits",
+    "repo": "Visitune/AUDITOLIB",
+    "demo": "https://auditolib.vercel.app",
+    "host": "Vercel",
+    "category": "Audit & certification",
+    "summary": "Auditolib - Planification d'Audits"
+  },
+  {
+    "name": "brcgs-audit-assistant",
+    "title": "BRCGS Audit Assistant",
+    "repo": "Visitune/brcgs-audit-assistant",
+    "demo": "https://brcgs-audit-assistant.vercel.app",
+    "host": "Vercel",
+    "category": "Audit & certification",
+    "summary": "BRCGS Audit Assistant"
+  },
+  {
+    "name": "BRCGSDIR",
+    "title": "BRCGS Explorer V7 — Directory",
+    "repo": "Visitune/BRCGSDIR",
+    "demo": "https://visitune.github.io/BRCGSDIR/",
+    "host": "GitHub Pages",
+    "category": "Audit & certification",
+    "summary": "BRCGS Explorer V7 — Directory"
+  },
+  {
+    "name": "codex-watch-search",
+    "title": "Codex Watch & Search — Textes officiels Codex Alimentarius",
+    "repo": "Visitune/codex-watch-search",
+    "demo": "https://codex-watch-search.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "Surveillance et recherche plein texte sur les standards (CXS), guidelines (CXG), codes of practice (CXC) et MRLs du Codex Alimentarius. 401 textes • EN/FR • FTS hybride."
+  },
+  {
+    "name": "DESIGNHYGIENE",
+    "title": "Design Hygiène — Audit terrain EHEDG / 3-A",
+    "repo": "Visitune/DESIGNHYGIENE",
+    "demo": "https://visitune.github.io/DESIGNHYGIENE/",
+    "host": "GitHub Pages",
+    "category": "Hygiène & HACCP",
+    "summary": "Design Hygiène — Audit terrain EHEDG / 3-A"
+  },
+  {
+    "name": "diot",
+    "title": "Audit Insight",
+    "repo": "Visitune/diot",
+    "demo": "https://visitune.github.io/diot/",
+    "host": "GitHub Pages",
+    "category": "Audit & certification",
+    "summary": "Audit Insight"
+  },
+  {
+    "name": "ECORARE",
+    "title": "Recall Manager - Gestion IFS & Ecocert",
+    "repo": "Visitune/ECORARE",
+    "demo": "https://ecorare.vercel.app",
+    "host": "Vercel",
+    "category": "Hygiène & HACCP",
+    "summary": "Recall Manager - Gestion IFS & Ecocert"
+  },
+  {
+    "name": "eu-food-contaminant-limits-search",
+    "title": "suivi des reglementation contmaint 20203 915",
+    "repo": "Visitune/eu-food-contaminant-limits-search",
+    "demo": "https://eu-food-contaminant-limits-search.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "suivi des reglementation contmaint 20203 915"
+  },
+  {
+    "name": "FDA_RRMT_DATA",
+    "title": "RRM-FT Assistant v2 — FSMA 204",
+    "repo": "Visitune/FDA_RRMT_DATA",
+    "demo": "https://visitune.github.io/FDA_RRMT_DATA/",
+    "host": "GitHub Pages",
+    "category": "Hygiène & HACCP",
+    "summary": "RRM-FT Assistant v2 — FSMA 204"
+  },
+  {
+    "name": "food-risk-compliance-intelligence-assistant",
+    "title": "Genre de Horizon scannin pour food risk",
+    "repo": "Visitune/food-risk-compliance-intelligence-assistant",
+    "demo": "https://food-risk-compliance-intelligence-assistant-visitunes-projects.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "Log in to Vercel to manage your projects, deployments, domains, and team."
+  },
+  {
+    "name": "FOOD-SAFETY-HORIZON-SCAN",
+    "title": "Food Safety Horizon Scanning · Global Recall Intelligence",
+    "repo": "Visitune/FOOD-SAFETY-HORIZON-SCAN",
+    "demo": "https://food-safety-horizon-scan.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "Food Safety Horizon Scanning · Global Recall Intelligence"
+  },
+  {
+    "name": "foodriskintel",
+    "title": "Food Risk Intelligence",
+    "repo": "Visitune/foodriskintel",
+    "demo": "https://visitune.github.io/foodriskintel/",
+    "host": "GitHub Pages",
+    "category": "Veille réglementaire",
+    "summary": "Veille fraude et non-conformités sur les matières premières pour les entreprises certifiées IFS."
+  },
+  {
+    "name": "Foodsafetywatch",
+    "title": "FoodSafetyWatch — Service de veille réglementaire et sécurité des aliments par VisiPilot",
+    "repo": "Visitune/Foodsafetywatch",
+    "demo": "https://foodsafetywatch.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "Veille réglementaire et sécurité des aliments certifiée par VisiPilot. Alertes temps réel, décryptage des textes officiels et conformité internationale."
+  },
+  {
+    "name": "GUIDEUROPE",
+    "title": "Registre Hygiène Europe",
+    "repo": "Visitune/GUIDEUROPE",
+    "demo": "https://guideurope.vercel.app",
+    "host": "Vercel",
+    "category": "Hygiène & HACCP",
+    "summary": "Registre Hygiène Europe"
+  },
+  {
+    "name": "HACCP-validation",
+    "title": "Validation des mesures de maîtrise HACCP — Guide",
+    "repo": "Visitune/HACCP-validation",
+    "demo": "https://visitune.github.io/HACCP-validation/",
+    "host": "GitHub Pages",
+    "category": "Hygiène & HACCP",
+    "summary": "Guide d"
+  },
+  {
+    "name": "ifs-audit-companion",
+    "title": "IFS Audit Companion",
+    "repo": "Visitune/ifs-audit-companion",
+    "demo": "https://ifs-audit-companion.vercel.app",
+    "host": "Vercel",
+    "category": "Audit & certification",
+    "summary": "IFS Audit Companion"
+  },
+  {
+    "name": "IFSMAJ_intelligence",
+    "title": "NC Analyzer — IFS Food v8 · Standalone",
+    "repo": "Visitune/IFSMAJ_intelligence",
+    "demo": "https://ifsmaj-intelligence.vercel.app",
+    "host": "Vercel",
+    "category": "Audit & certification",
+    "summary": "NC Analyzer — IFS Food v8 · Standalone"
+  },
+  {
+    "name": "IFSNEOREVIEW",
+    "title": "IFS Reviewer - Mode Collaboratif",
+    "repo": "Visitune/IFSNEOREVIEW",
+    "demo": "https://visitune.github.io/IFSNEOREVIEW/",
+    "host": "GitHub Pages",
+    "category": "Audit & certification",
+    "summary": "IFS Reviewer - Mode Collaboratif"
+  },
+  {
+    "name": "LANALYTICS-MXNS",
+    "title": "LabAnalytics Pro | Mérieux Data Suite",
+    "repo": "Visitune/LANALYTICS-MXNS",
+    "demo": "https://lanalytics-mxns.vercel.app",
+    "host": "Vercel",
+    "category": "Données & outils",
+    "summary": "LabAnalytics Pro | Mérieux Data Suite"
+  },
+  {
+    "name": "lexalim-france",
+    "title": "LexAlim par VisiPilot — Veille réglementaire alimentaire",
+    "repo": "Visitune/lexalim-france",
+    "demo": "https://lexalim-france.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "Outil d"
+  },
+  {
+    "name": "PetfoodSmart",
+    "title": "PetFoodSmart - Pet Food Ingredient Scanner",
+    "repo": "Visitune/PetfoodSmart",
+    "demo": "https://petfood-smart.vercel.app",
+    "host": "Vercel",
+    "category": "Données & outils",
+    "summary": "Scan pet food labels instantly. AI-powered ingredient analysis gives your pet's food a safety grade from A to F."
+  },
+  {
+    "name": "planneur-IFS",
+    "title": "Audit Planner Ecocert",
+    "repo": "Visitune/planneur-IFS",
+    "demo": "https://planneur-ifs.vercel.app",
+    "host": "Vercel",
+    "category": "Audit & certification",
+    "summary": "Génération de plans d'audit IFS/BRC et bilans de clôture"
+  },
+  {
+    "name": "powerppwr",
+    "title": "powerPPWR — EU Packaging Regulation 2025/40 Compliance & Declaration Engine",
+    "repo": "Visitune/powerppwr",
+    "demo": "https://powerppwr.vercel.app",
+    "host": "Vercel",
+    "category": "Emballages & PPWR",
+    "summary": "powerPPWR by VisiPilot — EU Packaging Regulation 2025/40 Compliance Engine & Official Declaration of Conformity Generator"
+  },
+  {
+    "name": "PPWR",
+    "title": "Wiki PPWR — Règlement (UE) 2025/40",
+    "repo": "Visitune/PPWR",
+    "demo": "https://visitune.github.io/PPWR/",
+    "host": "GitHub Pages",
+    "category": "Emballages & PPWR",
+    "summary": "Wiki bilingue du règlement européen PPWR (UE) 2025/40 : articles, échéances, obligations et textes liés."
+  },
+  {
+    "name": "rappelconso",
+    "title": "RappelConso — Exploration Alimentation",
+    "repo": "Visitune/rappelconso",
+    "demo": "https://rappelconso.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "Explorez plus de 13 000 fiches de rappel conso alimentaire. Graphiques, analyses statistiques et recherche interactive temps reel."
+  },
+  {
+    "name": "RASFF-dash",
+    "title": "RASFF Analytics Platform",
+    "repo": "Visitune/RASFF-dash",
+    "demo": "https://rasff-dash.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "RASFF Analytics Platform"
+  },
+  {
+    "name": "rasff-fraud",
+    "title": "EU Agri-Food Fraud Suspicions – April 2026",
+    "repo": "Visitune/rasff-fraud",
+    "demo": "https://rasff-fraud.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "EU Agri-Food Fraud Suspicions – April 2026"
+  },
+  {
+    "name": "SIMPLE_GUIDE_METRO",
+    "title": "DGCCRF MetroGuide (par VisiPilot)",
+    "repo": "Visitune/SIMPLE_GUIDE_METRO",
+    "demo": "https://visitune.github.io/SIMPLE_GUIDE_METRO/",
+    "host": "GitHub Pages",
+    "category": "Hygiène & HACCP",
+    "summary": "DGCCRF MetroGuide (par VisiPilot)"
+  },
+  {
+    "name": "simulateur-audit-ifs",
+    "title": "Simulateur d'audit",
+    "repo": "Visitune/simulateur-audit-ifs",
+    "demo": "https://visitune.github.io/simulateur-audit-ifs/",
+    "host": "GitHub Pages",
+    "category": "Audit & certification",
+    "summary": "Simulateur d'audit"
+  },
+  {
+    "name": "supplytrack",
+    "title": "VISITRACK - Gestion Documents Fournisseurs & Conformité",
+    "repo": "Visitune/supplytrack",
+    "demo": "https://simvia-docucompliance-supplytrack.vercel.app",
+    "host": "Vercel",
+    "category": "Fournisseurs",
+    "summary": "VISITRACK (socle SupplyTrack) : gestion documentaire et suivi des certificats de conformité fournisseurs avec alertes automatiques d"
+  },
+  {
+    "name": "village",
+    "title": "Audit Insight — Suivi des audits",
+    "repo": "Visitune/village",
+    "demo": "https://visitune.github.io/village/",
+    "host": "GitHub Pages",
+    "category": "Audit & certification",
+    "summary": "Audit Insight — Suivi des audits"
+  },
+  {
+    "name": "VISI-DMS",
+    "title": "VISI-DMS",
+    "repo": "Visitune/VISI-DMS",
+    "demo": "https://visi-dms.vercel.app",
+    "host": "Vercel",
+    "category": "Fournisseurs",
+    "summary": "VISI-DMS"
+  },
+  {
+    "name": "VISI-EU-PESTICIDES",
+    "title": "EU Pesticides MRL Monitor",
+    "repo": "Visitune/VISI-EU-PESTICIDES",
+    "demo": "https://visi-eu-pesticides.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "Veille réglementaire LMR pesticides EU"
+  },
+  {
+    "name": "visi-fraudcontrol",
+    "title": "VISI-Fraudcontrol | Expert Food Fraud",
+    "repo": "Visitune/visi-fraudcontrol",
+    "demo": "https://visi-fraudcontrol.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "VISI-Fraudcontrol | Expert Food Fraud"
+  },
+  {
+    "name": "VISI-GNC",
+    "title": "VisiCat — Gestion des non-conformités",
+    "repo": "Visitune/VISI-GNC",
+    "demo": "https://visicat.vercel.app",
+    "host": "Vercel",
+    "category": "Inspection & contrôle",
+    "summary": "VisiCat — gestion des non-conformités et des actions correctives (CAPA) pour l"
+  },
+  {
+    "name": "VISI-INSPECT--Google",
+    "title": "VISI-INSPECT",
+    "repo": "Visitune/VISI-INSPECT--Google",
+    "demo": "https://visi-inspect-google.vercel.app",
+    "host": "Vercel",
+    "category": "Inspection & contrôle",
+    "summary": "VISI-INSPECT"
+  },
+  {
+    "name": "VISI-PREDICT",
+    "title": "VISI-Predict — Prix légumes bio",
+    "repo": "Visitune/VISI-PREDICT",
+    "demo": "https://visi-predict.vercel.app",
+    "host": "Vercel",
+    "category": "Données & outils",
+    "summary": "VISI-Predict — Prix légumes bio"
+  },
+  {
+    "name": "VISI-veille",
+    "title": "VISI-Veille - Veille Réglementaire",
+    "repo": "Visitune/VISI-veille",
+    "demo": "https://visi-veille.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "VISI-Veille - Veille Réglementaire"
+  },
+  {
+    "name": "visichecklab",
+    "title": "Visichecklab par VisiPilot | Pré-vérification des étiquettes alimentaires",
+    "repo": "Visitune/visichecklab",
+    "demo": "https://visichecklab.vercel.app",
+    "host": "Vercel",
+    "category": "Inspection & contrôle",
+    "summary": "Pré-vérification assistée par IA des étiquettes alimentaires en France et dans l"
+  },
+  {
+    "name": "visichefs",
+    "title": "VisiChef HACCP FR — PMS 21/12/2009",
+    "repo": "Visitune/visichefs",
+    "demo": "https://visitune.github.io/visichefs/",
+    "host": "GitHub Pages",
+    "category": "Hygiène & HACCP",
+    "summary": "PMS complet Arrêté 21/12/2009 + Paquet Hygiène — 10 registres obligatoires"
+  },
+  {
+    "name": "visiprotect",
+    "title": "FoodDefense AI Analyst",
+    "repo": "Visitune/visiprotect",
+    "demo": "https://visiprotect.vercel.app",
+    "host": "Vercel",
+    "category": "Hygiène & HACCP",
+    "summary": "FoodDefense AI Analyst"
+  },
+  {
+    "name": "VISIwatch",
+    "title": "VISIwatch AI - Veille Réglementaire",
+    "repo": "Visitune/VISIwatch",
+    "demo": "https://vis-iwatch.vercel.app",
+    "host": "Vercel",
+    "category": "Veille réglementaire",
+    "summary": "VISIwatch AI - Veille Réglementaire"
+  },
+  {
+    "name": "badira-haccp",
+    "title": "BADIRA HACCP",
+    "repo": null,
+    "demo": "https://badira-haccp.vercel.app",
+    "host": "Vercel",
+    "category": "Hygiène & HACCP",
+    "summary": "Application de contrôle HACCP pour BADIRA"
+  },
+  {
+    "name": "mcdeau",
+    "title": "MCDE·3D — Guide ACS 2025 | Matériaux au contact de l'eau",
+    "repo": null,
+    "demo": "https://mcdeau.netlify.app",
+    "host": "Netlify",
+    "category": "Emballages & PPWR",
+    "summary": "Lecteur 3D interactif du guide DGS 2025 sur les matériaux au contact de l"
+  },
+  {
+    "name": "simpldoc",
+    "title": "SimpleDoc — Lisibilité des documents réglementaires et qualité",
+    "repo": null,
+    "demo": "https://simpldoc.netlify.app",
+    "host": "Netlify",
+    "category": "Données & outils",
+    "summary": "Analyse de lisibilité en français pour textes réglementaires, normes, procédures et instructions de travail. Fonctionne sans IA ; assistant Groq optionnel."
+  },
+  {
+    "name": "cannerdeproduit",
+    "title": "Inventaire par scan",
+    "repo": null,
+    "demo": "https://cannerdeproduit.netlify.app",
+    "host": "Netlify",
+    "category": "Données & outils",
+    "summary": "Inventaire par scan"
+  },
+  {
+    "name": "palcodex",
+    "title": "Dossier de validation — Étiquetage allergènes (UE + Codex)",
+    "repo": null,
+    "demo": "https://palcodex.netlify.app",
+    "host": "Netlify",
+    "category": "Inspection & contrôle",
+    "summary": "Dossier de validation — Étiquetage allergènes (UE + Codex)"
+  },
+  {
+    "name": "quizzppwr",
+    "title": "PPWR Quiz Pro — 40 questions | IFS Livre Blanc",
+    "repo": null,
+    "demo": "https://quizzppwr.netlify.app",
+    "host": "Netlify",
+    "category": "Formation",
+    "summary": "PPWR Quiz Pro — 40 questions | IFS Livre Blanc"
+  },
+  {
+    "name": "um2tracker",
+    "title": "UM2 Tracker, English review guide",
+    "repo": null,
+    "demo": "https://um2tracker.netlify.app",
+    "host": "Netlify",
+    "category": "Audit & certification",
+    "summary": "UM2 Tracker, English review guide"
+  },
+  {
+    "name": "fsscdatabase",
+    "title": "fsscdatabase",
+    "repo": null,
+    "demo": "https://fsscdatabase.netlify.app",
+    "host": "Netlify",
+    "category": "Audit & certification",
+    "summary": "fsscdatabase"
+  },
+  {
+    "name": "bananabase",
+    "title": "BanaCol Basic — Contrôle agréage bananes",
+    "repo": null,
+    "demo": "https://bananabase.netlify.app",
+    "host": "Netlify",
+    "category": "Données & outils",
+    "summary": "Contrôle agréage bananes : étalonnage fond blanc, coloration AIB fiche 5, rapport PDF local ou email. 100% offline."
+  },
+  {
+    "name": "citrus-mark",
+    "title": "CitrusMark — Citrus CCI + Diseases | Reception & Degreening",
+    "repo": null,
+    "demo": "https://citrus-mark.netlify.app",
+    "host": "Netlify",
+    "category": "Données & outils",
+    "summary": "CitrusMark — citrus CCI + diseases, reception & degreening, 100% offline PWA. Local control files."
+  },
+  {
+    "name": "visi-banana",
+    "title": "BanaColor — Évaluation colorimétrique bananes | Réception & Mûrisserie",
+    "repo": null,
+    "demo": "https://visi-banana.netlify.app",
+    "host": "Netlify",
+    "category": "Données & outils",
+    "summary": "BanaColor — évaluation colorimétrique bananes Cavendish stades 1-7, 100% offline. Réception & mûrisserie, fichiers de contrôle locaux."
+  },
+  {
+    "name": "brcgsv9",
+    "title": "BRCGS V9 Navigator — Food Safety Issue 9",
+    "repo": null,
+    "demo": "https://brcgsv9.netlify.app",
+    "host": "Netlify",
+    "category": "Audit & certification",
+    "summary": "BRCGS V9 Navigator — Food Safety Issue 9"
+  },
+  {
+    "name": "ifs-ppwr",
+    "title": "IFS PPWR — De la Réglementation à l'Action",
+    "repo": null,
+    "demo": "https://ifs-ppwr.netlify.app",
+    "host": "Netlify",
+    "category": "Emballages & PPWR",
+    "summary": "IFS PPWR — De la Réglementation à l'Action"
+  },
+  {
+    "name": "efsa-riskemergent",
+    "title": "EFSA — Risques Émergents & Fraude Alimentaire",
+    "repo": null,
+    "demo": "https://efsa-riskemergent.netlify.app",
+    "host": "Netlify",
+    "category": "Veille réglementaire",
+    "summary": "EFSA — Projets d"
+  },
+  {
+    "name": "connect-erp",
+    "title": "Connexion ERP – Outils Qualité",
+    "repo": null,
+    "demo": "https://connect-erp.netlify.app",
+    "host": "Netlify",
+    "category": "Données & outils",
+    "summary": "Connexion ERP – Outils Qualité"
+  },
+  {
+    "name": "miel-juin26",
+    "title": "Directive Petit-Déjeuner 2024/1438 — Ce qui change vraiment",
+    "repo": null,
+    "demo": "https://miel-juin26.netlify.app",
+    "host": "Netlify",
+    "category": "Données & outils",
+    "summary": "Directive (UE) 2024/1438 — ce qui change pour le miel, les jus de fruits et les confitures. Outils interactifs d"
+  },
+  {
+    "name": "famiqs-v6rv4",
+    "title": "FAMI-QS V6 Rev4 — Guide bilingue",
+    "repo": null,
+    "demo": "https://famiqs-v6rv4.netlify.app",
+    "host": "Netlify",
+    "category": "Audit & certification",
+    "summary": "FAMI-QS V6 Rev4 — Guide bilingue"
+  },
+  {
+    "name": "dis-iso22002026",
+    "title": "ISO 22000 éd. 3 — Révision 2026 | Présentation interactive v2",
+    "repo": null,
+    "demo": "https://dis-iso22002026.netlify.app",
+    "host": "Netlify",
+    "category": "Audit & certification",
+    "summary": "ISO 22000 éd. 3 — Révision 2026 | Présentation interactive v2"
+  },
+  {
+    "name": "ssafe-foodfraude",
+    "title": "SSAFE Food Fraud VACCP",
+    "repo": null,
+    "demo": "https://ssafe-foodfraude.netlify.app",
+    "host": "Netlify",
+    "category": "Veille réglementaire",
+    "summary": "SSAFE Food Fraud Vulnerability Assessment Tool - interactive web app in French and English"
+  },
+  {
+    "name": "gemba-aioui",
+    "title": "Gemba Walk Inspector Pro",
+    "repo": null,
+    "demo": "https://gemba-aioui.netlify.app",
+    "host": "Netlify",
+    "category": "Hygiène & HACCP",
+    "summary": "Gemba Walk Inspector Pro"
+  },
+  {
+    "name": "gemba-simple",
+    "title": "Gemba Walk Inspector",
+    "repo": null,
+    "demo": "https://gemba-simple.netlify.app",
+    "host": "Netlify",
+    "category": "Hygiène & HACCP",
+    "summary": "Gemba Walk Inspector"
+  },
+  {
+    "name": "gembawoke",
+    "title": "Gemba Walk Inspector",
+    "repo": null,
+    "demo": "https://gembawoke.netlify.app",
+    "host": "Netlify",
+    "category": "Hygiène & HACCP",
+    "summary": "Gemba Walk Inspector"
+  },
+  {
+    "name": "regleau",
+    "title": "Obligations Eau - Industries Agroalimentaires | Réseau Public",
+    "repo": null,
+    "demo": "https://regleau.netlify.app",
+    "host": "Netlify",
+    "category": "Veille réglementaire",
+    "summary": "Obligations Eau - Industries Agroalimentaires | Réseau Public"
+  },
+  {
+    "name": "ifs-suspension",
+    "title": "IFS Suspension Intelligence — V6 Performance",
+    "repo": null,
+    "demo": "https://ifs-suspension.netlify.app",
+    "host": "Netlify",
+    "category": "Audit & certification",
+    "summary": "IFS Suspension Intelligence — V6 Performance"
+  }
+]

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Catalogue des applications VisiPilot — sécurité alimentaire, audit, veille réglementaire et qualité.">
+<title>Catalogue des outils — VisiPilot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#d42426;--gold:#f8b229;--dark:#0b0c10;--glass:rgba(255,255,255,.06);--line:rgba(248,178,41,.25);--muted:#d5d8df}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Roboto',system-ui,sans-serif;background:var(--dark) url('https://raw.githubusercontent.com/Visitune/AVENTCALIFS/main/asset/chad-madden-SUTfFCAHV_A-unsplash.jpg') center/cover fixed;color:#fff;background-blend-mode:multiply}
+body::before{content:'';position:fixed;inset:0;background:rgba(0,0,0,.76);z-index:-1}
+a{color:var(--gold)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:2rem 1.4rem 3rem}
+header{text-align:center;margin-bottom:1.6rem}
+.banner{display:block;width:min(760px,100%);height:110px;object-fit:cover;object-position:center;margin:0 auto 1rem;border-radius:18px;border:2px solid rgba(248,178,41,.6);box-shadow:0 12px 30px rgba(0,0,0,.5)}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,4.5vw,3.2rem);color:var(--gold);margin:0}
+.sub{color:var(--muted);font-size:.9rem;letter-spacing:.1em;text-transform:uppercase}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:1.4rem 0;padding:12px;background:var(--glass);border:1px solid var(--line);border-radius:14px;backdrop-filter:blur(10px)}
+input,select{font:inherit;padding:9px 12px;border-radius:9px;border:1px solid rgba(255,255,255,.25);background:rgba(10,12,18,.85);color:#fff}
+input[type=search]{flex:1 1 260px}
+select{flex:0 1 230px}
+.count{margin-left:auto;align-self:center;color:var(--muted);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.2rem;backdrop-filter:blur(12px);display:flex;flex-direction:column;min-height:190px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card h2{font-size:1.05rem;margin:.35rem 0;color:#fff;line-height:1.35}
+.cat{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);font-weight:700}
+.card p{font-size:.85rem;line-height:1.5;color:var(--muted);flex:1;margin:.6rem 0}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.links a{font-size:.8rem;font-weight:700;text-decoration:none;border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:5px 12px}
+.links a:hover{border-color:var(--gold)}
+nav{margin-top:2rem;text-align:center}
+nav a{display:inline-block;padding:10px 22px;border-radius:999px;background:var(--gold);color:#201400;font-weight:700;text-decoration:none}
+@media(max-width:600px){.count{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+  <img id="catBanner" class="banner" src="asset/noel/noel-01.png" alt="VisiPilot — édition Noël du jour">
+  <h1>Parc d'applications</h1>
+  <p class="sub">VisiPilot · Sécurité alimentaire, qualité &amp; réglementaire</p>
+</header>
+
+<div class="bar">
+  <input type="search" id="q" placeholder="Rechercher un outil, un thème, un règlement…" aria-label="Rechercher">
+  <select id="cat" aria-label="Filtrer par catégorie"><option value="">Toutes les catégories</option></select>
+  <span class="count" id="count" role="status" aria-live="polite"></span>
+</div>
+
+<div class="grid" id="grid"></div>
+<nav><a href="index.html">← Retour au calendrier 2026</a></nav>
+</main>
+
+<script src="catalogue.js"></script>
+<script>
+(function () {
+  'use strict';
+  var now = new Date();
+  var dateParam = new URLSearchParams(location.search).get('date');
+  if (dateParam && /^\d{4}-\d{2}-\d{2}$/.test(dateParam)) {
+    var parsed = new Date(dateParam + 'T12:00:00');
+    if (!isNaN(parsed.getTime())) now = parsed;
+  }
+  var day = now.getDate();
+  var i = ((day - 1) % 6 + 6) % 6;
+  document.getElementById('catBanner').src = 'asset/noel/noel-' + ('0' + (i + 1)).slice(-2) + '.png';
+
+  var items = window.CATALOGUE || [];
+  var grid = document.getElementById('grid');
+  var q = document.getElementById('q'), cat = document.getElementById('cat');
+  var count = document.getElementById('count');
+
+  function load() {
+    if (items.length) { init(); return; }
+    fetch('catalogue.json').then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (d) { items = d; init(); })
+      .catch(function () { count.textContent = 'Données indisponibles.'; });
+  }
+
+  function init() {
+    var categories = [];
+    items.forEach(function (it) { if (categories.indexOf(it.category) < 0) categories.push(it.category); });
+    categories.sort();
+    categories.forEach(function (c) {
+      var o = document.createElement('option'); o.value = c; o.textContent = c; cat.appendChild(o);
+    });
+    function render() {
+      var needle = q.value.trim().toLowerCase();
+      var shown = items.filter(function (it) {
+        var okCat = !cat.value || it.category === cat.value;
+        var hay = [it.title, it.name, it.summary, it.category].join(' ').toLowerCase();
+        return okCat && (!needle || hay.indexOf(needle) >= 0);
+      });
+      grid.replaceChildren();
+      shown.forEach(function (it) {
+        var card = document.createElement('article'); card.className = 'card';
+        var c = document.createElement('span'); c.className = 'cat'; c.textContent = it.category || 'Outil';
+        var h = document.createElement('h2'); h.textContent = it.title;
+        var p = document.createElement('p'); p.textContent = it.summary || '';
+        var links = document.createElement('div'); links.className = 'links';
+        var a = document.createElement('a'); a.href = it.demo; a.target = '_blank'; a.rel = 'noopener'; a.textContent = "Ouvrir l'outil ↗";
+        links.appendChild(a);
+        if (it.repo) {
+          var g = document.createElement('a'); g.href = 'https://github.com/' + it.repo; g.target = '_blank'; g.rel = 'noopener'; g.textContent = 'Code GitHub';
+          links.appendChild(g);
+        }
+        card.appendChild(c); card.appendChild(h); card.appendChild(p); card.appendChild(links);
+        grid.appendChild(card);
+      });
+      count.textContent = shown.length + ' application' + (shown.length > 1 ? 's' : '');
+    }
+    q.addEventListener('input', render);
+    cat.addEventListener('change', render);
+    render();
+  }
+  load();
+})();
+</script>
+</body>
+</html>
