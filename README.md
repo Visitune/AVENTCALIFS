@@ -32,6 +32,7 @@ Le fond est choisi par **jour du mois**, pas au hasard : `index = jour % 7` sur 
 .
 ├── index.html                 # page unique : avent 2026 + vœux 2027
 ├── catalogue.html             # vitrine filtrable de 71 applications
+├── cartes/                    # carte PNG 2027, vidéo MP4, page de présentation
 ├── tools.json                 # SOURCE de vérité : 24 outils du calendrier
 ├── tools.js                   # copie de tools.json (fallback file://)
 ├── catalogue.json             # 71 applications du catalogue
@@ -51,7 +52,8 @@ Le fond est choisi par **jour du mois**, pas au hasard : `index = jour % 7` sur 
 ├── admin/
 │   ├── tools-editor.html      # éditeur / validateur / téléchargement des JSON
 │   ├── generate-data.py       # régénération depuis « Parc applications.html »
-│   └── make_logo.py           # régénération du logo de Noël
+│   ├── make_logo.py           # régénération du logo de Noël
+│   └── make_carte_video.py    # génère la carte et la vidéo de vœux 2027
 └── archive/
     ├── index_old.html         # ancien calendrier quiz (historique)
     └── …                      # banques de questions IFS (historique)
@@ -94,6 +96,28 @@ Les captures sont dans `asset/previews/preview-01.jpg` … `preview-24.jpg`. Ell
 
 Guirlande de lumières clignotantes, sapin animé, flocons à trois profondeurs avec déviation, étoiles scintillantes, numéros dégradés or/givre, case du jour pulsante, confettis lors de l'ouverture des vœux, titre à effet shimmer. Toutes les animations sont désactivées automatiquement si le système demande « réduire les animations ».
 
+### Du 25 au 31 décembre
+
+Le calendrier contient les jours 1 à 24 plus la case 25 « Vœux ». La case 25 reste verrouillée jusqu'au 1er janvier 2027. Du 25 au 31 décembre, les cases 1-24 sont donc marquées « passées » et le compteur affiche 24/25 : il n'y a pas de contenu nouveau à publier pour ces dates. Le 1er janvier, le site bascule automatiquement sur la carte Bonne Année 2027 (bilingue FR/EN).
+
+La bascule est gérée côté client, selon la date/heure du visiteur : il n'y a pas de tâche planifiée ni de déploiement à faire le 29 ou le 31 décembre. Pour vérifier la bascule sans attendre, utiliser `index.html?date=2027-01-01`.
+
+### Cartes et vidéos de vœux
+
+Deux supports sont prêts dans le dossier `cartes/` :
+
+- [`cartes/carte-bonne-annee-2027.png`](cartes/carte-bonne-annee-2027.png) — carte image 1080 × 1350 px, bilingue FR/EN, sur l’IA & l’automatisation sur le terrain (performance & food safety) ;
+- [`cartes/video-bonne-annee-2027.mp4`](cartes/video-bonne-annee-2027.mp4) — vidéo 1080 × 1920 px, 12 s, 30 fps, sans audio, même message ;
+- [`cartes/index.html`](cartes/index.html) — page de présentation avec les deux fichiers et les liens de téléchargement.
+
+Les fichiers peuvent être régénérés avec :
+
+```bash
+python3 admin/make_carte_video.py
+```
+
+Voir [`cartes/README.md`](cartes/README.md) pour les détails et les options.
+
 ### Les 6 bannières de Noël
 
 Les six visuels fournis dans `VisiPilot_6_versions_Noel_individuelles/` ont été copiés dans `asset/noel/noel-01.png … noel-06.png` (noms simplifiés pour les URL). Ils sont utilisés à quatre endroits :
@@ -129,8 +153,8 @@ Le catalogue contient les 71 applications actives, non personnelles et non inter
 Depuis le dossier copié dans le dépôt :
 
 ```powershell
-git add index.html catalogue.html tools.json tools.js catalogue.json catalogue.js netlify.toml README.md signature.html logo.png logo-visipilot-noel*.png asset/noel asset/previews VisiPilot_6_versions_Noel_individuelles admin legacy archive
-git commit -m "AVENTCALIFS 2026 : calendrier 24 outils + voeux 2027"
+git add index.html catalogue.html tools.json tools.js catalogue.json catalogue.js netlify.toml README.md signature.html logo.png logo-visipilot-noel*.png asset/noel asset/previews VisiPilot_6_versions_Noel_individuelles admin legacy archive cartes
+git commit -m "Carte et vidéo de vœux 2027 : IA & automatisation sur le terrain"
 git push origin main
 ```
 

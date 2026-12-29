@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carte de vœux 2027 — VisiPilot</title>
+  <meta name="description" content="Carte de vœux 2027 et vidéo animée de bonne année de VisiPilot — IA & automatisation sur le terrain, performance & food safety.">
+  <style>
+    :root{
+      --red:#d42426; --gold:#f8b229; --dark:#0b0c10;
+      --muted:#d9dde6; --green:#165b33;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; color:#fff; font-family:Roboto, system-ui, sans-serif;
+      background:
+        radial-gradient(ellipse at 50% -10%, rgba(212,36,38,.35), transparent 55%),
+        radial-gradient(ellipse at 50% 110%, rgba(248,178,41,.22), transparent 55%),
+        linear-gradient(180deg,#050c18 0%,#071b2d 45%,#0e3550 100%);
+      min-height:100vh;
+    }
+    body::before{
+      content:''; position:fixed; inset:0; pointer-events:none;
+      background-image:
+        radial-gradient(2px 2px at 20% 30%, #fff8, transparent),
+        radial-gradient(2px 2px at 70% 20%, #fff8, transparent),
+        radial-gradient(2px 2px at 45% 65%, #fff6, transparent),
+        radial-gradient(2px 2px at 85% 75%, #fff6, transparent),
+        radial-gradient(2px 2px at 10% 80%, #fff4, transparent);
+      opacity:.8;
+    }
+    .wrap{position:relative; max-width:1180px; margin:0 auto; padding:2.5rem 1.25rem 4rem}
+    header{text-align:center; margin-bottom:2rem}
+    .eyebrow{
+      letter-spacing:.26em; text-transform:uppercase; font-size:.75rem;
+      color:var(--gold); margin:0 0 .6rem;
+    }
+    h1{
+      font-family:"Playfair Display", Georgia, serif; margin:0;
+      font-size:clamp(2rem,5vw,3.6rem); font-weight:700;
+      background:linear-gradient(90deg,#fff3cf,#f8b229,#fff3cf,#d42426,#fff3cf);
+      background-size:300% auto; -webkit-background-clip:text; background-clip:text; color:transparent;
+      animation:shimmer 8s linear infinite;
+    }
+    @keyframes shimmer{to{background-position:300% center}}
+    .sub{color:var(--muted); letter-spacing:.14em; text-transform:uppercase; font-size:.8rem; margin:.7rem 0 0}
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:2rem; align-items:start}
+    .card{
+      background:rgba(255,255,255,.06); border:1px solid rgba(248,178,41,.35);
+      border-radius:24px; padding:1.25rem; backdrop-filter:blur(12px);
+      box-shadow:0 24px 60px rgba(0,0,0,.45);
+    }
+    .card h2{
+      font-family:"Playfair Display", Georgia, serif; font-size:1.5rem; margin:.2rem 0 1rem;
+      color:var(--gold);
+    }
+    .card p{line-height:1.7; font-weight:300; color:var(--muted)}
+    .card .fr{border-left:3px solid var(--gold); padding-left:1rem}
+    .card .en{border-left:3px solid rgba(248,178,41,.4); padding-left:1rem; margin-top:1rem}
+    img.content{display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 18px 40px rgba(0,0,0,.5)}
+    video{width:100%; height:auto; border-radius:16px; background:#000; box-shadow:0 18px 40px rgba(0,0,0,.5)}
+    .btn-row{display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.25rem}
+    .btn{
+      display:inline-flex; align-items:center; gap:.5rem; padding:.8rem 1.3rem;
+      border-radius:999px; text-decoration:none; font-weight:700; border:1px solid transparent;
+      transition:transform .25s, box-shadow .25s;
+    }
+    .btn.primary{background:linear-gradient(120deg,var(--red),#e8452c 60%,var(--gold)); color:#fff}
+    .btn.secondary{background:rgba(255,255,255,.1); color:#fff; border-color:rgba(248,178,41,.45)}
+    .btn:hover{transform:translateY(-3px); box-shadow:0 10px 24px rgba(248,178,41,.35)}
+    .meta{font-size:.8rem; color:#aeb6c2; margin-top:1rem}
+    footer{text-align:center; color:#9aa1ae; font-size:.8rem; padding:2rem 1rem 0}
+    footer a{color:var(--gold)}
+    @media (max-width:600px){.wrap{padding-top:1.5rem} .card{padding:1rem}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">VisiPilot · Food Safety Excellence</p>
+      <h1>Carte de vœux 2027</h1>
+      <p class="sub">Bonne Année 2027 · Happy New Year 2027</p>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>La carte</h2>
+        <img class="content" src="carte-bonne-annee-2027.png" alt="Carte de vœux Bonne Année 2027 de VisiPilot" width="1080" height="1350">
+        <div class="btn-row">
+          <a class="btn primary" href="carte-bonne-annee-2027.png" download>Télécharger la carte (PNG)</a>
+          <a class="btn secondary" href="../index.html?date=2027-01-01">Ouvrir la page des vœux</a>
+        </div>
+        <p class="meta">Format 1080 × 1350 px (4:5) · texte bilingue FR/EN · IA & automatisation sur le terrain.</p>
+      </article>
+
+      <article class="card">
+        <h2>La vidéo</h2>
+        <video controls preload="metadata" poster="carte-bonne-annee-2027.png" width="1080" height="1920">
+          <source src="video-bonne-annee-2027.mp4" type="video/mp4">
+          Votre navigateur ne prend pas en charge la vidéo. <a href="video-bonne-annee-2027.mp4">Télécharger la vidéo</a>.
+        </video>
+        <div class="btn-row">
+          <a class="btn primary" href="video-bonne-annee-2027.mp4" download>Télécharger la vidéo (MP4)</a>
+        </div>
+        <p class="meta">Format 1080 × 1920 px (9:16) · 12 s · 30 fps · sans audio.</p>
+      </article>
+    </section>
+
+    <section class="card" style="margin-top:2rem">
+      <h2>Vœux 2027</h2>
+      <p style="font-size:1.25rem; color:var(--gold); text-align:center;">IA sur le terrain. Pas dans les slides.</p>
+      <p style="font-size:1.1rem; color:#fff; text-align:center;">AI on the ground. Not in slides.</p>
+      <p style="font-size:1.2rem; color:var(--muted); text-align:center; margin-top:1rem;">Performance · Food Safety · 2027</p>
+      <div class="btn-row" style="justify-content:center;">
+        <a class="btn primary" href="https://visipilot.com" target="_blank" rel="noopener">🌐 visipilot.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026-2027 VisiPilot — Expertise en sécurité alimentaire · <a href="https://visipilot.com" target="_blank" rel="noopener">visipilot.com</a></p>
+  </footer>
+</body>
+</html>
