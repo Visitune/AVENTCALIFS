@@ -307,7 +307,8 @@ footer p{margin:.8rem 0 0;font-size:.78rem;color:#999}
     });
   }
   function showWishes() {
-    document.getElementById('wishesLogo').src = logoFor(25);
+    var wishesLogo = document.getElementById('wishesLogo');
+    if (wishesLogo) wishesLogo.src = logoFor(25);
     document.getElementById('adventView').hidden = true;
     document.getElementById('wishesView').hidden = false;
     document.title = 'Bonne Année 2027 — VisiPilot';
